@@ -1,0 +1,5 @@
+[mcp_servers.clientsql]
+url = "https://app.clientsql.com/mcp"
+
+[mcp_servers.clientsql.http_headers]
+Authorization = "Bearer WiBfHL8OMQFgTPbi5L-T3LEoJiydsAtBf3j4-9gWD1o"
